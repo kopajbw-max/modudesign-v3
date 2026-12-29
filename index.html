@@ -30,21 +30,23 @@
 {
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
-  "name": "모두디자인",
+  "name": "모두디자인 인테리어",
   "alternateName": "MODU DESIGN",
   "description": "천안·아산을 중심으로 아파트·상가·주택 리모델링을 하는 인테리어 디자인 스튜디오. 7년 이상 100건이 넘는 프로젝트, 대표가 직접 시공과 현장 관리를 맡습니다.",
   "telephone": "+82-41-415-1411",
+  "founder": { "@type": "Person", "name": "김지운" },
+  "taxID": "311-11-54251",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "신부14길 23 건물 1층",
-    "addressLocality": "동남구 신부동",
-    "addressRegion": "충청남도 천안시",
+    "streetAddress": "신부14길 23, 1층",
+    "addressLocality": "천안시 동남구",
+    "addressRegion": "충청남도",
     "addressCountry": "KR"
   },
   "areaServed": ["충청남도 천안시", "충청남도 아산시", "경기도 수원시"],
   "sameAs": [
     "https://pf.kakao.com/_xaxckAG",
-    "https://m.blog.naver.com/modudesign0501",
+    "https://blog.naver.com/modudesign0501",
     "https://www.instagram.com/modu_kim/",
     "https://m.place.naver.com/place/1572088280/home",
     "https://o2o.ohou.se/partner/myhome/20716224"
@@ -318,6 +320,8 @@ ul,ol{list-style:none}
 .side-card dt{color:var(--mute)}
 .side-card dd a{color:var(--ink);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
 .side-card dd a:hover{color:var(--accent)}
+.side-card .biz-note{margin-top:12px;padding-top:12px;border-top:1px solid var(--line-2);font-size:13px;line-height:1.6;color:var(--mute)}
+.side-card .nb{white-space:nowrap}
 @media (min-width:861px){.side{position:sticky;top:84px}}
 @media (max-width:860px){.quote-grid{grid-template-columns:1fr;gap:22px}.frow{grid-template-columns:1fr;gap:0}.frow .f{margin-top:18px}.form-card{padding:18px}}
 @media (min-width:861px) and (max-width:1000px){.quote-grid{grid-template-columns:1fr}}
@@ -327,11 +331,20 @@ ul,ol{list-style:none}
 .foot-in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .foot b{font-family:var(--f-h);font-size:18px;color:var(--ink)}
 .foot .en{font-family:var(--f-b);font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--mute);margin-left:7px}
-.foot address{font-style:normal;margin-top:5px;font-size:13.5px;color:var(--sub)}
-.foot p{margin-top:3px;font-size:13.5px;color:var(--sub)}
+.foot p{margin-top:5px;font-size:13.5px;color:var(--sub)}
 .foot nav{display:flex;flex-wrap:wrap;gap:8px 14px;align-content:flex-start;max-width:560px}
 .foot nav a{font-size:13.5px;color:var(--ink);text-decoration:underline;text-underline-offset:2px}
 .foot nav a:hover{color:var(--accent)}
+.foot-biz{margin-top:24px;padding-top:20px;border-top:1px solid var(--line-2)}
+.biz-h{font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--accent)}
+.biz-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 28px;margin-top:12px}
+.biz-list div{display:grid;grid-template-columns:100px 1fr;column-gap:10px;align-items:baseline}
+.biz-list .addr{grid-column:span 2}
+.biz-list dt{font-size:13.5px;line-height:1.55;color:var(--mute);white-space:nowrap}
+.biz-list dd{font-size:14px;line-height:1.55;color:var(--ink);min-width:0}
+.biz-list dd a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.biz-list dd a:hover{color:var(--accent)}
+@media (max-width:860px){.biz-list{grid-template-columns:1fr;gap:6px}.biz-list .addr{grid-column:auto}}
 .foot-credit{margin-top:18px;font-size:12.5px;color:var(--mute)}
 
 /* 모바일 하단 바 */
@@ -721,12 +734,13 @@ ul,ol{list-style:none}
             <dl>
               <div><dt>카카오톡 채널</dt><dd><a href="https://pf.kakao.com/_xaxckAG" target="_blank" rel="noopener">pf.kakao.com/_xaxckAG</a></dd></div>
               <div><dt>네이버 톡톡</dt><dd><a href="http://talk.naver.com/w437ec" target="_blank" rel="noopener">모두디자인 톡톡</a></dd></div>
-              <div><dt>네이버 블로그</dt><dd><a href="https://m.blog.naver.com/modudesign0501" target="_blank" rel="noopener">blog.naver.com/<wbr>modudesign0501</a></dd></div>
+              <div><dt>네이버 블로그</dt><dd><a href="https://blog.naver.com/modudesign0501" target="_blank" rel="noopener">blog.naver.com/<wbr>modudesign0501</a></dd></div>
               <div><dt>인스타그램</dt><dd><a href="https://www.instagram.com/modu_kim/" target="_blank" rel="noopener">@modu_kim</a></dd></div>
               <div><dt>오늘의집</dt><dd><a href="https://o2o.ohou.se/partner/myhome/20716224" target="_blank" rel="noopener">시공업체 모두디자인</a></dd></div>
               <div><dt>네이버 플레이스</dt><dd><a href="https://m.place.naver.com/place/1572088280/home" target="_blank" rel="noopener">모두디자인 인테리어</a></dd></div>
-              <div><dt>주소</dt><dd>충청남도 천안시 동남구 신부14길 23 건물 1층</dd></div>
+              <div><dt>주소</dt><dd>충청남도 천안시 동남구 신부14길 <span class="nb">23, 1층</span></dd></div>
             </dl>
+            <p class="biz-note">모두디자인 인테리어 · 대표 김지운 · <span class="nb">사업자등록번호 311-11-54251</span></p>
           </div>
         </aside>
       </div>
@@ -738,17 +752,26 @@ ul,ol{list-style:none}
   <div class="wrap foot-in">
     <div>
       <b>모두디자인</b><span class="en">MODU DESIGN</span>
-      <address>충청남도 천안시 동남구 신부14길 23 건물 1층 (신부동)</address>
-      <p>041-415-1411 · 천안 · 아산 · 수원 · 평일 09:00~19:00</p>
+      <p>천안 · 아산 · 수원 · 평일 09:00~19:00</p>
     </div>
     <nav aria-label="모두디자인 채널">
       <a href="https://pf.kakao.com/_xaxckAG" target="_blank" rel="noopener">카카오톡 채널</a>
-      <a href="https://m.blog.naver.com/modudesign0501" target="_blank" rel="noopener">네이버 블로그</a>
+      <a href="https://blog.naver.com/modudesign0501" target="_blank" rel="noopener">네이버 블로그</a>
       <a href="https://www.instagram.com/modu_kim/" target="_blank" rel="noopener">인스타그램 @modu_kim</a>
       <a href="https://o2o.ohou.se/partner/myhome/20716224" target="_blank" rel="noopener">오늘의집</a>
       <a href="https://m.place.naver.com/place/1572088280/home" target="_blank" rel="noopener">네이버 플레이스</a>
       <a href="#top">맨 위로</a>
     </nav>
+  </div>
+  <div class="wrap foot-biz">
+    <h2 class="biz-h">사업자 정보</h2>
+    <dl class="biz-list">
+      <div><dt>상호명</dt><dd>모두디자인 인테리어</dd></div>
+      <div><dt>대표자명</dt><dd>김지운</dd></div>
+      <div><dt>사업자등록번호</dt><dd class="num">311-11-54251</dd></div>
+      <div class="addr"><dt>사업장 주소</dt><dd>충청남도 천안시 동남구 신부14길 23, 1층</dd></div>
+      <div><dt>상담 전화번호</dt><dd><a class="num" href="tel:041-415-1411">041-415-1411</a></dd></div>
+    </dl>
   </div>
   <div class="wrap foot-credit">공개된 정보(카카오톡 채널·네이버 블로그·네이버 플레이스·인스타그램·오늘의집)로 만든 홈페이지 시안 · 으노 스튜디오</div>
 </footer>
